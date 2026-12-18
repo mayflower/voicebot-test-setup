@@ -148,7 +148,7 @@ async def entrypoint(ctx: agents.JobContext) -> None:
             api.TransferSIPParticipantRequest(
                 room_name=ctx.room.name,
                 participant_identity=caller.identity,
-                transfer_to=f"tel:{target}",
+                transfer_to=f"sip:{target}",
                 play_dialtone=True,
             )
         )
